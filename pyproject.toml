@@ -1,0 +1,14 @@
+[project]
+name = "codex-hack"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "gitpython>=3.1.46",
+    "networkx>=3.6.1",
+    "openai>=2.16.0",
+    "rich>=14.3.1",
+    "tree-sitter>=0.25.2",
+    "typer>=0.21.1",
+]

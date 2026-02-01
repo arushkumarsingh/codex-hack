@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "safe-delete"
+version = "0.0.0"
+description = "Safe delete planning and validation tools"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+sdx = "safe_delete.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["safe_delete*"]
